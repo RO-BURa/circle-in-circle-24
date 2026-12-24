@@ -1,0 +1,1 @@
+CHECKC m=13 k=11 worker 5/8 frontier 326 nodes 6366797 fail 0 alpha 29778657099

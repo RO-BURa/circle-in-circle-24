@@ -1,0 +1,2 @@
+SUMMARY m=12 k=12 nodes 187737037 rsplit 79332155 csplit 14536363 fail 0 maxstack 53 contractions 1662286038 A 476458513655
+elapsed 11326

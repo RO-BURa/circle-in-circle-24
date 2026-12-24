@@ -1,0 +1,1 @@
+CHECKC m=4 k=20 worker 0/1 frontier 1 nodes 289881 fail 0 alpha 29778657099

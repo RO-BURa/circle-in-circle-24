@@ -1,0 +1,2 @@
+SUMMARY m=7 k=17 nodes 1837779 rsplit 918889 csplit 0 fail 0 maxstack 16 contractions 13736643 A 476458513655
+elapsed 181

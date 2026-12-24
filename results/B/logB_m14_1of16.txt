@@ -1,0 +1,3 @@
+word 20417 mask 369959 TARGET boxes 5 accepted 0
+word 33041 mask 698957 TARGET boxes 3061 accepted 0
+CHECK m=14 worker 1/16 words 41272 boxes 458924 accepted 0 targetwords 2 failwords 0

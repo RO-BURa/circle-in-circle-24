@@ -1,0 +1,6 @@
+word 19363 mask 350867 TARGET boxes 613 accepted 0
+word 20579 mask 373395 TARGET boxes 13 accepted 0
+word 32755 mask 693837 TARGET boxes 599 accepted 0
+word 40979 mask 1395277 TARGET boxes 25985 accepted 0
+word 40995 mask 1397395 TARGET boxes 7173 accepted 0
+CHECK m=14 worker 3/16 words 41272 boxes 1717046 accepted 0 targetwords 5 failwords 0
